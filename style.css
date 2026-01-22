@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+.logo {
+    display: inline-block;
+    width: 40%;
+    padding: 20px;
+    padding-left: 30px;
+    text-transform: capitalize;
+    color: #002D69;
+    font-size: 20px;
+}
+
+.nav {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 30px;
+    width: 50%;
+    text-align: right;
+    word-spacing: 40px;
+
+}
+
+li {
+    display: inline-block;
+    font-size: 20px;
+
+}
+
+div img {
+    width: 100%;
+}
+
+.dhead {
+    margin: 30px;
+    margin-bottom: 0%;
+    text-transform: uppercase;
+    font-family: lato, sans-serif;
+    color: #002D69;
+}
+
+.card {
+     width: 221.36px;
+    height: 221.36px;
+    margin:  12px;
+    margin-top: 5px;
+    border-radius: 2px;
+    display: inline-block;
+    padding: 10px;
+    
+}
+
+.dh3{
+    color: #002D69;
+    font-family: lato, sans-serif;
+    text-transform: capitalize;
+    text-align: center;
+    padding-top: 10px;
+    margin-top: 10px;
+    
+    
+}
+.table{
+    padding-top: 10px;
+    margin-top: 10px;
+}
+td {
+    width: 50%;
+    height: 100%;
+    text-align: center;
+    background-color: #002D69;
+    word-spacing: 2px;
+    ;
+
+}
+
+.thead {
+    text-transform: uppercase;
+    font-family: lato, sans-serif;
+    line-height: 100%;
+    color: #FFFFFF;
+    font-weight: 700;
+}
+
+.para {
+    margin: 10px;
+    font-family: lato, sans-serif;
+    color: #FFFFFF;
+}
+
+.button {
+    padding: 8px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    color: #002D69;
+    text-transform: uppercase;
+}
+.card2{
+width: 392.19px;
+height: 392.19px;
+display: inline-block;
+margin: 15px 2px 2px 2px;
+margin-left: 20px;
+padding: 12px;
+}
+.button1{
+    padding: 8px 20px;
+    margin: 10px;
+    cursor: pointer;
+    background-color: #002D69;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    
+ }
