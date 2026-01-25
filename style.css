@@ -43,37 +43,34 @@ div img {
 }
 
 .card {
-     width: 221.36px;
+    width: 221.36px;
     height: 221.36px;
-    margin:  12px;
-    margin-top: 5px;
+    margin-left: 20px;
+    margin-bottom: 40px;
+    margin-top: 10px;
     border-radius: 2px;
     display: inline-block;
     padding: 10px;
-    
+
 }
 
-.dh3{
+.dh3 {
     color: #002D69;
     font-family: lato, sans-serif;
     text-transform: capitalize;
     text-align: center;
-    padding-top: 10px;
+    padding-top: 0px;
     margin-top: 10px;
-    
-    
+
+
 }
-.table{
-    padding-top: 10px;
-    margin-top: 10px;
-}
-td {
+
+
+.td {
     width: 50%;
-    height: 100%;
     text-align: center;
     background-color: #002D69;
     word-spacing: 2px;
-    ;
 
 }
 
@@ -92,27 +89,90 @@ td {
 }
 
 .button {
-    padding: 8px 20px;
+    width: 170.33px;
+    height: 42px;
     margin: 10px;
     cursor: pointer;
     border-radius: 5px;
     color: #002D69;
     text-transform: uppercase;
 }
-.card2{
-width: 392.19px;
-height: 392.19px;
-display: inline-block;
-margin: 15px 2px 2px 2px;
-margin-left: 20px;
-padding: 12px;
+
+.card2 {
+
+    width: 392.19px;
+    height: 392.19px;
+    display: inline-block;
+    margin: 15px 2px 2px 2px;
+    margin-left: 25px;
+    padding: 12px;
+
 }
-.button1{
-    padding: 8px 20px;
-    margin: 10px;
+
+.button1 {
+    width: 170.33px;
+    height: 42px;
     cursor: pointer;
     background-color: #002D69;
+    border-radius: 4px;
+    font-family: lato, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
     text-transform: uppercase;
     color: #FFFFFF;
-    
- }
+    margin-top: 10px;
+    margin-left: 45%;
+    /* padding: 10px; */
+}
+
+.card3 {
+    width: 392px;
+    height: 206px;
+    border: 1px solid #DADADA;
+    display: inline-block;
+    margin-top: 35px;
+    margin-left: 35px;
+    margin-bottom: 40px;
+    text-align: center;
+    line-height: 20px;
+}
+
+.para3 {
+    font-family: monospace;
+    font-weight: 400;
+    color: #343434;
+
+}
+
+.link {
+    font-family: monospace;
+    text-decoration: none;
+}
+
+.button2 {
+    cursor: pointer;
+    background-color: #002D69;
+    border-radius: 4px;
+    font-family: lato, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-top: 50px;
+    margin-left: 45%;
+    width: 170.33px;
+    height: 42px;
+}
+.td1{
+    width: 943px;
+    height: 400px;
+    text-align: center;
+    background-color: #FFFFFF;
+}
+.footer{
+    background-color: #B8E0EF;
+    padding: 50px;
+    margin-top: 30px;
+    /* width: 50px;
+    height: 50px; */
+}
